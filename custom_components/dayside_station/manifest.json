@@ -1,0 +1,12 @@
+{
+  "domain": "dayside_station",
+  "name": "Dayside Station",
+  "codeowners": ["@kckern"],
+  "config_flow": true,
+  "documentation": "https://github.com/kckern/dayside-station-ha",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/kckern/dayside-station-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
