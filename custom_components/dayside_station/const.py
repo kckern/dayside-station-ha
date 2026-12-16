@@ -31,4 +31,4 @@ UNAVAILABLE_AFTER: Final = 30.0
 STREAM_READ_TIMEOUT: Final = 75.0
 REQUEST_TIMEOUT: Final = 15.0
 
-PLATFORMS: Final[list[Platform]] = []
+PLATFORMS: Final = [Platform.BINARY_SENSOR, Platform.BUTTON, Platform.EVENT]
