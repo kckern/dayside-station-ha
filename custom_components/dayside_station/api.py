@@ -101,7 +101,9 @@ class SseParser:
                     # A CR at the end of the chunk: the LF may follow later.
                     self._buffer = b""
                     self._skip_lf = True
-            if (event := self._line(line.decode("utf-8", errors="replace"))) is not None:
+            if (
+                event := self._line(line.decode("utf-8", errors="replace"))
+            ) is not None:
                 events.append(event)
         return events
 
@@ -222,7 +224,7 @@ class DaysideClient:
         message = resp.reason or ""
         try:
             body = await resp.json(content_type=None)
-        except (ValueError, aiohttp.ClientError):
+        except ValueError, aiohttp.ClientError:
             body = None
         if isinstance(body, dict):
             code = body.get("code")

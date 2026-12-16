@@ -33,11 +33,11 @@ def parse(*chunks: bytes) -> list[SseEvent]:
 # --- parser -----------------------------------------------------------------
 
 CANNED = (
-    b"id: e1.0\nevent: hello\ndata: {\"cursor\":\"e1.0\"}\n\n"
+    b'id: e1.0\nevent: hello\ndata: {"cursor":"e1.0"}\n\n'
     b": ping\n\n"
-    b"id: e1.1\nevent: state\ndata: {\"type\":\"state\",\n"
-    b"data: \"entities\":{}}\n\n"
-    b"id: e1.2\nevent: manifest_changed\ndata: {\"type\":\"manifest_changed\"}\n\n"
+    b'id: e1.1\nevent: state\ndata: {"type":"state",\n'
+    b'data: "entities":{}}\n\n'
+    b'id: e1.2\nevent: manifest_changed\ndata: {"type":"manifest_changed"}\n\n'
 )
 EXPECTED = [
     SseEvent("e1.0", "hello", '{"cursor":"e1.0"}'),

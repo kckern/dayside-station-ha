@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pair with Dayside Station",
+        "description": "In Dayside Station, open Admin, System, Integrations, Home Assistant, then Connections, and create a pairing code. The code is valid for 10 minutes and works once.",
+        "data": {
+          "url": "Dayside Station address",
+          "code": "Pairing code"
+        },
+        "data_description": {
+          "url": "The address you open Dayside Station at, with http:// or https:// and the port.",
+          "code": "8 characters. Case, spaces and dashes are ignored."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Pair again",
+        "description": "Dayside Station at {url} no longer accepts this connection: the pairing was revoked or replaced. Create a new pairing code in Dayside Station Admin and enter it here.",
+        "data": {
+          "code": "Pairing code"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the address",
+        "description": "Use this when Dayside Station moved to a new address. The pairing stays the same.",
+        "data": {
+          "url": "Dayside Station address"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter an address that starts with http:// or https://.",
+      "invalid_code": "The code is unknown, used or expired. Create a new one.",
+      "invalid_auth": "Dayside Station at this address does not accept this pairing.",
+      "rate_limited": "Too many pairing attempts. Wait a minute and try again.",
+      "cannot_connect": "Could not reach Dayside Station at this address.",
+      "unknown": "Unexpected error. Check the Home Assistant log."
+    },
+    "abort": {
+      "already_configured": "This Dayside Station is already set up.",
+      "reauth_successful": "Paired again.",
+      "reconfigure_successful": "The address was updated."
+    }
+  }
+}
